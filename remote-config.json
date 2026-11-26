@@ -1,14 +1,14 @@
 {
   "newsRu": [
     {
-      "datetime": "2026-10-02T18:57:08.438805600Z",
-      "text": "Проблемы с СБП были решены, больше предупреждение о недоверенном получателе возникать не должно.\n\nТакже недавно мы добавили новый способ покупки через GGsel - они принимают СБП, карты РФ, РБ, Казахстана и других стран в рублях, долларах и евро (только убедитесь что на сайте выбрана нужная страна/валюта).\nЕсли у вас были проблемы с другими способами, то теперь можете попробовать через GGsel."
+      "datetime": "2026-11-26T21:31:54.442918200Z",
+      "text": "Началась черная пятница, а значит начались и скидки на Pass!\n\nНапоминаем, что Pass разблокирует множество дополнительных возможностей приложения, а также предоставляет доступ к высокому качеству во всех стриминговых сервисах.\n\nВсе подробности о Pass вы можете найти в разделе профиля.\nСкидки продлятся до 6 декабря включительно."
     }
   ],
   "newsEn": [
     {
-      "datetime": "2026-09-30T21:57:11.719330400Z",
-      "text": "We've added a new purchase option through GGsel. They accept cards of many countries, with payments available in RUB/USD/EUR (just make sure you select the correct country and currency on the site).\nSo if you had problems with the other payment methods, you can now try purchasing through GGsel instead."
+      "datetime": "2026-11-26T21:31:54.442918200Z",
+      "text": "Black Friday has started and Pass discounts are also here!\n\nPass unlocks a wide range of additional app features and provides access to high-quality content on all streaming services.\n\nYou can find all the details about Pass in the profile section.\nDiscounts last until December 6 inclusive."
     }
   ],
   "beta": {

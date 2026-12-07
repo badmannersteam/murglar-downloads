@@ -1,16 +1,6 @@
 {
-  "newsRu": [
-    {
-      "datetime": "2026-11-26T21:31:54.442918200Z",
-      "text": "Началась черная пятница, а значит начались и скидки на Pass!\n\nНапоминаем, что Pass разблокирует множество дополнительных возможностей приложения, а также предоставляет доступ к высокому качеству во всех стриминговых сервисах.\n\nВсе подробности о Pass вы можете найти в разделе профиля.\nСкидки продлятся до 6 декабря включительно."
-    }
-  ],
-  "newsEn": [
-    {
-      "datetime": "2026-11-26T21:31:54.442918200Z",
-      "text": "Black Friday has started and Pass discounts are also here!\n\nPass unlocks a wide range of additional app features and provides access to high-quality content on all streaming services.\n\nYou can find all the details about Pass in the profile section.\nDiscounts last until December 6 inclusive."
-    }
-  ],
+  "newsRu": [],
+  "newsEn": [],
   "beta": {
     "distributions": [
       {

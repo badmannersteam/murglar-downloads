@@ -1,6 +1,16 @@
 {
-  "newsRu": [],
-  "newsEn": [],
+  "newsRu": [
+    {
+      "datetime": "2026-12-25T01:21:37.225537800Z",
+      "text": "Новогодние скидочки уже активны и продлятся до 7 января включительно!\nВсе подробности о Pass вы всегда можете найти в профиле в приложении.\n\nА еще на Новый Год будет традиционный розыгрыш Pass на 3 месяца!"
+    }
+  ],
+  "newsEn": [
+    {
+      "datetime": "2026-12-25T01:21:44.738264400Z",
+      "text": "New Year's discounts are already active and will last until January 7!\nYou can always find all the details about Pass in the profile in the app.\n\nAlso on the New Year there will be a traditional giveaway of promo codes for a 3-months Pass!"
+    }
+  ],
   "beta": {
     "distributions": [
       {
